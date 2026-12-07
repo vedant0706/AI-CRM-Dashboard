@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+/* ─────────────────────────────────────────────────────────────
+   AICRM Dashboard — professional design tokens (Tailwind v4 @theme)
+   Modern fintech-inspired palette with purple/indigo brand,
+   clean typography, and refined shadows.
+   ───────────────────────────────────────────────────────────── */
+@theme {
+  /* Brand indigo-violet scale - professional and modern */
+  --color-brand-50: #f5f3ff;
+  --color-brand-100: #ede9fe;
+  --color-brand-200: #ddd6fe;
+  --color-brand-300: #c4b5fd;
+  --color-brand-400: #a78bfa;
+  --color-brand-500: #8b5cf6;
+  --color-brand-600: #7c3aed;
+  --color-brand-700: #6d28e9;
+  --color-brand-800: #5b21b6;
+  --color-brand-900: #4c1d96;
+
+  /* Accent teal for highlights and success states */
+  --color-teal-500: #14b8a6;
+  --color-teal-600: #0d9488;
+
+  /* Semantic surfaces — light canvas with subtle gradients */
+  --color-canvas: #f8fafc;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f1f5f9;
+  --color-ink: #0f172a;
+  --color-ink-soft: #64748b;
+  --color-line: #e2e8f0;
+
+  /* Typography - clean modern pairing */
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --font-display: "Inter", system-ui, sans-serif;
+
+  /* Radii & shadows — refined, professional feel */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+
+  /* Shadows - subtle and refined */
+  --shadow-sm: 0 1px 2px rgba(2, 8, 20, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(2, 8, 20, 0.05), 0 2px 4px rgba(2, 8, 20, 0.03);
+  --shadow-lg: 0 10px 15px -3px rgba(2, 8, 20, 0.08), 0 4px 6px -2px rgba(2, 8, 20, 0.04);
+  --shadow-xl: 0 20px 25px -5px rgba(2, 8, 20, 0.1), 0 8px 10px -6px rgba(2, 8, 20, 0.05);
+  --shadow-pop: 0 25px 50px -12px rgba(2, 8, 20, 0.15);
+  --shadow-card: 0 1px 3px rgba(2, 8, 20, 0.04), 0 4px 6px -1px rgba(2, 8, 20, 0.05);
+}
+
+/* Base resets ─────────────────────────────────────────────── */
+* {
+  border-color: var(--color-line);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Headings - consistent, clean typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+
+/* Custom slim scrollbars for a refined feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+  border: 2px solid #f1f5f9;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Reusable utility layer */
+@layer utilities {
+  .card {
+    background: var(--color-surface);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-card);
+    border: 1px solid var(--color-line);
+  }
+
+  /* Brand gradient - modern purple/indigo */
+  .brand-gradient {
+    background: linear-gradient(90deg, var(--color-brand-500), var(--color-brand-700));
+  }
+  .brand-gradient-hover:hover {
+    background: linear-gradient(90deg, var(--color-brand-600), var(--color-brand-800));
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  /* Smooth fade-up animation */
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .animate-fade-up {
+    animation: fade-up 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  /* Fade-in animation */
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  .animate-fade-in {
+    animation: fade-in 0.3s ease-out both;
+  }
+
+  /* Subtle scale animation */
+  @keyframes scale-in {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+  }
+  .animate-scale-in {
+    animation: scale-in 0.25s cubic-bezier(0.4, 0, 0.2, 1) both;
+  }
+}
+
+/* Dark mode styles */
+@layer base {
+  html.dark {
+    --color-canvas: #0f172a;
+    --color-surface: #111827;
+    --color-surface-muted: #1f2937;
+    --color-ink: #f8fafc;
+    --color-ink-soft: #cbd5e1;
+    --color-line: #374151;
+  }
+
+  html.dark .card {
+    background: var(--color-surface);
+    border-color: var(--color-line);
+  }
+
+  html.dark .brand-gradient {
+    background: linear-gradient(90deg, #a78bfa, #8b5cf6);
+  }
+}
