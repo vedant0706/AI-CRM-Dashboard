@@ -29,7 +29,20 @@ app.use(express.urlencoded({ extended: true }));
 if (process.env.NODE_ENV !== 'production') app.use(morgan("dev"));
 
 
+// Ensure MongoDB is connected on serverless requests (e.g. Vercel)
+app.use(async (req, res, next) => {
+    try {
+        await connectDB();
+        next();
+    } catch (error) {
+        next(error);
+    }
+});
+
 // Routes
+app.get('/', (req, res) =>
+    res.json({ success: true, status: 'ok', service: 'TTP CRM API' })
+);
 app.get('/api/health', (req, res) =>
     res.json({ success: true, status: 'ok', service: 'TTP CRM API' })
 );
@@ -60,6 +73,8 @@ const start = async () => {
     }
 }
 
-start();
+if (!process.env.VERCEL) {
+    start();
+}
 
 export default app;
