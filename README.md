@@ -1,13 +1,13 @@
 # 🤖 AI CRM Dashboard – Production-Grade Full Stack CRM Platform
 
-![Stars](https://img.shields.io/github/stars/vedant0706/AICRMDashboard?style=for-the-badge)
-![Forks](https://img.shields.io/github/forks/vedant0706/AICRMDashboard?style=for-the-badge)
-![Watchers](https://img.shields.io/github/watchers/vedant0706/AICRMDashboard?style=for-the-badge)
-![Issues](https://img.shields.io/github/issues/vedant0706/AICRMDashboard?style=for-the-badge)
+![Stars](https://img.shields.io/github/stars/vedant0706/AI-CRM-Dashboard?style=for-the-badge)
+![Forks](https://img.shields.io/github/forks/vedant0706/AI-CRM-Dashboard?style=for-the-badge)
+![Watchers](https://img.shields.io/github/watchers/vedant0706/AI-CRM-Dashboard?style=for-the-badge)
+![Issues](https://img.shields.io/github/issues/vedant0706/AI-CRM-Dashboard?style=for-the-badge)
 
 ---
 
-**AI CRM Dashboard (TTP CRM)** is a **production-grade, full-stack Customer Relationship Management platform** powered by **Google Gemini AI**. Engineered to demonstrate real-world software engineering practices, it combines interactive sales pipeline management, lead and contact tracking, analytics visualization, and AI-assisted sales workflows.
+**AI CRM Dashboard (CRM)** is a **production-grade, full-stack Customer Relationship Management platform** powered by **Google Gemini AI**. Engineered to demonstrate real-world software engineering practices, it combines interactive sales pipeline management, lead and contact tracking, analytics visualization, and AI-assisted sales workflows.
 
 Built using the MERN stack, AI CRM Dashboard follows scalable architecture patterns for modern SaaS applications.
 
