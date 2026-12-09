@@ -1,9 +1,9 @@
 # 🤖 AI CRM Dashboard – Production-Grade Full Stack CRM Platform
 
-![Stars](https://img.shields.io/github/stars/vedant0706/AI-CRM-Dashboard?style=for-the-badge)
-![Forks](https://img.shields.io/github/forks/vedant0706/AI-CRM-Dashboard?style=for-the-badge)
-![Watchers](https://img.shields.io/github/watchers/vedant0706/AI-CRM-Dashboard?style=for-the-badge)
-![Issues](https://img.shields.io/github/issues/vedant0706/AI-CRM-Dashboard?style=for-the-badge)
+![Stars](https://img.shields.io/github/stars/vedant0706/AICRMDashboard?style=for-the-badge)
+![Forks](https://img.shields.io/github/forks/vedant0706/AICRMDashboard?style=for-the-badge)
+![Watchers](https://img.shields.io/github/watchers/vedant0706/AICRMDashboard?style=for-the-badge)
+![Issues](https://img.shields.io/github/issues/vedant0706/AICRMDashboard?style=for-the-badge)
 
 ---
 
